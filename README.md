@@ -13,7 +13,7 @@ It runs a background listener with a LaunchAgent, opens the macOS sound picker, 
 
 ## Requirements
 
-- macOS
+- MacOS
 - Xcode Command Line Tools with `swiftc`
 - A Bluetooth audio device already paired with the Mac
 - Permissions granted in `System Settings > Privacy & Security`
